@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="Account Deletion Request - Kiryat Noar" data-he="בקשת מחיקת חשבון - קרית נוער">Account Deletion Request - Kiryat Noar</title>
+    <style>
+        /* סגנון דומה לדף מדיניות פרטיות */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3d80 0%, #2d5aa8 100%);
+            min-height: 100vh;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+        .circle {
+            position: fixed; border-radius: 50%; opacity: 0.15; z-index: 0;
+        }
+        .circle1 { width: 300px; height: 300px; background: #b4c541; top: -100px; right: -100px; }
+        .circle2 { width: 200px; height: 200px; background: #ffffff; bottom: 50px; left: -50px; }
+        .circle3 { width: 150px; height: 150px; background: #b4c541; top: 40%; left: 10%; }
+        .circle4 { width: 250px; height: 250px; background: #ffffff; bottom: 20%; right: 5%; }
+        .circle5 { width: 100px; height: 100px; background: #b4c541; top: 70%; left: 50%; }
+
+        .container {
+            max-width: 700px; margin: 0 auto;
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 20px; padding: 40px;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.3);
+            position: relative; z-index: 1;
+        }
+
+        .header { text-align: center; margin-bottom: 40px; padding-bottom: 20px; border-bottom: 3px solid #b4c541; }
+        .header h1 { color: #1e3d80; font-size: 2.5em; margin-bottom: 10px; }
+        .header p { color: #666; font-size: 1.1em; }
+
+        p, li { color: #333; line-height: 1.8; margin-bottom: 15px; font-size: 1.05em; text-align: initial; }
+        ul { margin: 0 0 20px 30px; padding-left: 0; list-style-type: disc; }
+
+        .contact-box {
+            background: linear-gradient(135deg, #1e3d80 0%, #2d5aa8 100%);
+            color: white; padding: 30px; border-radius: 15px; margin-top: 40px; text-align: center;
+        }
+        .contact-box h2 { color: white; border-bottom: 2px solid #b4c541; padding-bottom: 15px; margin-bottom: 20px; }
+        .contact-box a { color: #b4c541; text-decoration: none; font-weight: bold; font-size: 1.2em; }
+        .contact-box a:hover { text-decoration: underline; }
+
+        .footer { text-align: center; margin-top: 40px; padding-top: 20px; border-top: 2px solid #eee; color: #666; }
+
+        /* שינוי שפה */
+        .language-toggle-container { text-align: right; margin-bottom: 20px; }
+        #languageToggle {
+            background-color: #b4c541; color: #1e3d80;
+            border: none; padding: 10px 20px; border-radius: 5px;
+            cursor: pointer; font-weight: bold; font-size: 1em;
+            transition: background-color 0.3s;
+        }
+        #languageToggle:hover { background-color: #a3b739; }
+
+        .lang-en { display: block; } .lang-he { display: none; }
+        html[dir="rtl"] .lang-en { display: none; } html[dir="rtl"] .lang-he { display: block; }
+        html[dir="rtl"] .language-toggle-container { text-align: left; }
+
+        @media (max-width: 768px) {
+            .container { padding: 20px; }
+            .header h1 { font-size: 1.8em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="circle circle1"></div>
+    <div class="circle circle2"></div>
+    <div class="circle circle3"></div>
+    <div class="circle circle4"></div>
+    <div class="circle circle5"></div>
+
+    <div class="container">
+        <div class="language-toggle-container">
+            <button id="languageToggle" data-en="Change Language" data-he="שינוי שפה">Change Language</button>
+        </div>
+
+        <div class="header">
+            <h1>
+                <span class="lang-en">Account Deletion Request</span>
+                <span class="lang-he">בקשת מחיקת חשבון</span>
+            </h1>
+            <p>
+                <span class="lang-en">If you wish to delete your account, please follow the instructions below.</span>
+                <span class="lang-he">אם ברצונך למחוק את החשבון שלך, אנא פעל לפי ההנחיות שלהלן.</span>
+            </p>
+        </div>
+
+        <p>
+            <span class="lang-en">To permanently delete your account and all associated personal information, please send an email requesting account deletion to the following address:</span>
+            <span class="lang-he">כדי למחוק לצמיתות את החשבון שלך ואת כל המידע האישי המשויך אליו, אנא שלח דוא"ל עם בקשת מחיקת חשבון לכתובת הבאה:</span>
+        </p>
+
+        <div class="contact-box">
+            <h2>
+                <span class="lang-en">Contact Email</span>
+                <span class="lang-he">דוא"ל ליצירת קשר</span>
+            </h2>
+            <a href="mailto:btjshiftis@gmail.com">btjshiftis@gmail.com</a>
+        </div>
+
+<div class="footer">
+    <p>
+        <span class="lang-en">© All Rights Reserved - ShiftIS</span>
+        <span class="lang-he">© כל הזכויות שמורות - ShiftIS</span>
+    </p>
+</div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const html = document.documentElement;
+            const toggleButton = document.getElementById('languageToggle');
+
+            let currentLang = 'en';
+
+            function updateLanguage(lang) {
+                currentLang = lang;
+                html.setAttribute('lang', lang);
+                html.setAttribute('dir', lang === 'he' ? 'rtl' : 'ltr');
+
+                toggleButton.textContent = toggleButton.getAttribute(`data-${lang === 'en' ? 'he' : 'en'}`);
+                
+                const elementsWithData = document.querySelectorAll('[data-en][data-he]');
+                elementsWithData.forEach(el => {
+                    const text = el.getAttribute(`data-${lang}`);
+                    if (text) el.textContent = text;
+                });
+
+                document.querySelector('title').textContent = document.querySelector('title').getAttribute(`data-${lang}`);
+            }
+
+            toggleButton.addEventListener('click', () => {
+                updateLanguage(currentLang === 'en' ? 'he' : 'en');
+            });
+
+            updateLanguage(currentLang);
+        });
+    </script>
+</body>
+</html>
